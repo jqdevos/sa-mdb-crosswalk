@@ -14,7 +14,7 @@ MDB boundaries in `data/mdb-{year}/`, as downloaded from the [MDB Spatial Hub](h
 
 **Results from 2009-2011 and 2011-2016 crosswalks:**
 
-![Crosswalk 2009-2016](output\changes_2009-2016.png)
+![Crosswalk 2009-2016](output/changes_2009-2016.png)
 
 Changes between 2009 and 2011 were mostly the incorporation of the 20 district management areas (sparsely populated farmland and conservation land) into neighbouring municipalities (MDB Notice 1022 of 2008). Changes between 2009 and 2016 checked against the 2016 *Local Government Handbook*
 
