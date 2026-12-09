@@ -1,0 +1,8 @@
+*.shp binary
+*.shx binary
+*.dbf binary
+*.prj binary
+*.cpg binary
+*.sbn binary
+*.sbx binary
+*.pdf binary
