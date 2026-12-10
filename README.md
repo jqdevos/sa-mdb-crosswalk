@@ -26,5 +26,6 @@ MDB boundary files: public use; no sale or commercial use.
 ## Related work
 
 - [Harmonised Local Authorities EW](https://github.com/amastrosavvas/Harmonised-Local-Authorities-EW): harmonised local authorities, England and Wales.
+- [Weir-Smith (2016)](https://scielo.org.za/pdf/sajs/v112n3-4/21.pdf): Discusses changing EA and magisterial district boundaries, resulting in modifiable areal unit problems.
 
 <!-- paste sessionInfo() at release -->
