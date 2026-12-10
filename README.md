@@ -16,7 +16,13 @@ MDB boundaries in `data/mdb-{year}/`, as downloaded from the [MDB Spatial Hub](h
 
 ![Crosswalk 2009-2016](output/changes_2009-2016.png)
 
-Changes between 2009 and 2011 were mostly the incorporation of the 20 district management areas (sparsely populated farmland and conservation land) into neighbouring municipalities (MDB Notice 1022 of 2008). Changes between 2009 and 2016 checked against the 2016 *Local Government Handbook*
+Changes between 2009 and 2011 were mostly the incorporation of the 20 district management areas (sparsely populated farmland and conservation land) into neighbouring municipalities (MDB Notice 1022 of 2008). Changes between 2009 and 2016 checked against the 2016 *Local Government Handbook.*
+
+## Test
+
+National Treasury's [Municipal Money](https://municipaldata.treasury.gov.za/docs#cube-demarcation_changes) lists the 2016 changes, accessible via their [API](https://municipaldata.treasury.gov.za/api/cubes/demarcation_changes). Our main successors by area match all 35 of NT's. This crosswalk adds area shares, a stated method and five boundary vintages. To the best of my knowledge, NT's method is not documented. The comparison is in `tests/nt-muni-money.R`.
+
+<!-- TODO: confirm NT's source/method (helpdesk@municipalmoney.gov.za); list area-only links for KZN211, KZN232, KZN273, KZN431 -->
 
 ## Licence
 
